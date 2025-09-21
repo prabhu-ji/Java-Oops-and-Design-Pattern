@@ -1,0 +1,15 @@
+# Java OOPs and Design Patterns
+
+This repository contains my learning journey in **Java Object-Oriented Programming (OOPs)** and **Low Level Design (LLD)**.  
+
+## 📂 Structure
+- Library Management System (OOP concepts practice)
+- Upcoming: Design Patterns implementations (Singleton, Factory, etc.)
+
+## 🚀 Run Instructions
+```bash
+# Compile
+javac -d out src/library/Main.java src/library/models/*.java src/library/services/*.java
+
+# Run
+java -cp out library.Main
